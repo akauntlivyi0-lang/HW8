@@ -1,0 +1,32 @@
+/* структури */
+.homework2 li:nth-child(2) {
+    color: yellow;
+}
+.homework2 li:first-child {
+    color: crimson;
+}
+.homework2 li:last-child {
+    color: darkcyan;
+}
+.homework2 li:nth-last-child(2) {
+    color: chartreuse;
+}
+.homework2  h3:not(h3:nth-last-of-type(1)) {
+    color: rgb(237, 100, 100);
+}
+
+/* стану */
+.homework2 li:hover {
+    background-color: tomato;
+    color: white;
+}
+.homework2 h3:active {
+    cursor: pointer;
+    background-color: black;
+}
+.homework2 a:visited {
+    color: rgb(133, 243, 129);
+}
+.homework2 a:focus {
+    background-color: darkorange;
+}
